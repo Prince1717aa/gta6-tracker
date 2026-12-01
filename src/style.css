@@ -333,3 +333,4 @@ textarea:focus, input:focus, select:focus { border-color: var(--accento); }
 /* evita le sottili righe tra le tile con zoom frazionario:
    le tile si sovrappongono di mezzo pixel e vengono disegnate normalmente */
 .leaflet-container .strato-mappa img.leaflet-tile { width: 256.6px !important; height: 256.6px !important; mix-blend-mode: normal; }
+.nota a { color: var(--accento-2); }

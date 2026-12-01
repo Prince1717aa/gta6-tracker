@@ -565,6 +565,7 @@ function renderAltro() {
     <p class="nota">Mappa: ${mappa.senzaImmagine ? 'nessuna immagine caricata' : `${esc(mappa.info.immagine)} (${mappa.info.larghezza}×${mappa.info.altezza}, ${mappa.info.modalita === 'tile' ? 'a tile' : 'immagine singola'})`}<br>
     Categorie: ${store.categorie.categorie.length} · Punti: ${tot}<br>
     Su iPhone: Safari → Condividi → “Aggiungi alla schermata Home”. Attenzione: l’app sulla Home ha dati separati da Safari.</p>
+    <p class="nota">Crediti: posizioni dei luoghi da <a href="https://map.gtadb.org" target="_blank" rel="noopener">GTA VI Landmarks Data – gtadb.org</a> (licenza <a href="https://creativecommons.org/licenses/by/4.0/deed.it" target="_blank" rel="noopener">CC BY 4.0</a>), convertite nelle coordinate di questa mappa. Elenco missioni da <a href="https://www.gtabase.com/gta-6/missions/" target="_blank" rel="noopener">gtabase.com</a>.</p>
     <p class="nota" id="a-versione"></p>
   </div>`;
 

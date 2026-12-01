@@ -250,3 +250,11 @@ Altri comandi utili:
 - **Ho aggiornato ma l'iPhone mostra la versione vecchia**: chiudi e riapri l'app; quando compare *Nuova versione disponibile* tocca **Aggiorna**.
 - **"Problemi nei dati" in Altro**: leggi il messaggio, di solito è una categoria scritta male o una coordinata fuori da 0–1.
 - **La mappa non si vede offline**: aprila una volta con internet e usa **Altro → Scarica tutta la mappa**.
+
+---
+
+## Crediti
+
+- **Posizioni dei luoghi** usate per le missioni: *GTA VI Landmarks Data (CC BY 4.0) — https://map.gtadb.org*, © GTADB.ORG and contributors, licenza [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Modifiche: le coordinate di gioco sono state convertite nelle coordinate dell'immagine della mappa (0–1).
+- **Elenco e ordine delle missioni**: [gtabase.com](https://www.gtabase.com/gta-6/missions/) (ogni scheda ha il link alla pagina della missione). Le descrizioni nell'app sono riassunti scritti per questo progetto.
+- Grand Theft Auto, GTA VI e i nomi collegati appartengono a Rockstar Games / Take-Two Interactive. Progetto personale non ufficiale.
