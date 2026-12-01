@@ -1,0 +1,44 @@
+[
+  {
+    "id": "esempio-1",
+    "nome": "ESEMPIO – Rapina di prova",
+    "categoria": "rapine",
+    "x": 0.42,
+    "y": 0.55,
+    "descrizione": "ESEMPIO: questo punto serve solo a mostrare come funziona l'app. Puoi cancellarlo.",
+    "requisiti": "ESEMPIO: nessuno",
+    "ricompensa": "ESEMPIO: nessuna",
+    "fonti": ["https://www.youtube.com/"],
+    "tag": ["esempio"],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "esempio-2",
+    "nome": "ESEMPIO – Gara di prova",
+    "categoria": "gare",
+    "x": 0.6,
+    "y": 0.35,
+    "descrizione": "ESEMPIO: punto finto per provare filtri e contatori. Puoi cancellarlo.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [],
+    "tag": ["esempio"],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "esempio-3",
+    "nome": "ESEMPIO – Bar di prova",
+    "categoria": "bar",
+    "x": 0.3,
+    "y": 0.7,
+    "descrizione": "ESEMPIO: punto finto della categoria Bar. Puoi cancellarlo.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": ["https://www.tiktok.com/", "https://www.instagram.com/"],
+    "tag": ["esempio"],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  }
+]

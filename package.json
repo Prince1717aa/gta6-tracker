@@ -1,0 +1,26 @@
+{
+  "name": "gta6-tracker",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/mappa.mjs --se-serve && vite --host",
+    "mappa": "node scripts/mappa.mjs",
+    "controlla": "node scripts/controlla-dati.mjs",
+    "build": "node scripts/controlla-dati.mjs && node scripts/mappa.mjs --se-serve && tsc --noEmit && vite build",
+    "preview": "vite preview --host",
+    "deploy": "node scripts/deploy.mjs"
+  },
+  "dependencies": {
+    "leaflet": "1.9.4",
+    "leaflet.markercluster": "1.5.3"
+  },
+  "devDependencies": {
+    "@types/leaflet": "1.9.20",
+    "@types/leaflet.markercluster": "1.5.5",
+    "sharp": "0.34.4",
+    "typescript": "5.9.3",
+    "vite": "8.3.8",
+    "vite-plugin-pwa": "2.0.0"
+  }
+}

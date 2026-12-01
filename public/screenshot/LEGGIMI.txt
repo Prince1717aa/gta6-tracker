@@ -1,0 +1,2 @@
+Qui puoi mettere gli screenshot dei punti (es. "rapina-banca.jpg").
+Nel file data/points.json scrivi poi:  "screenshot": "screenshot/rapina-banca.jpg"

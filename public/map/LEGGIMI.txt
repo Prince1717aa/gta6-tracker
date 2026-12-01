@@ -1,0 +1,5 @@
+Metti qui l'immagine della mappa (JPG, PNG o WEBP), per esempio "mappa.jpg".
+Deve esserci UNA sola immagine in questa cartella.
+Le tile (i pezzetti per lo zoom) vengono create in automatico da "npm run build"
+e dal deploy su GitHub: non devi caricarle tu.
+Vedi il README per i dettagli.

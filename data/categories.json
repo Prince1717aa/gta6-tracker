@@ -1,0 +1,26 @@
+{
+  "gruppi": [
+    { "id": "attivita", "nome": "Attività", "icona": "🎯", "colore": "#ff4f8b", "forma": "cerchio" },
+    { "id": "negozi", "nome": "Negozi e servizi", "icona": "🛍️", "colore": "#3fb6ff", "forma": "quadrato" }
+  ],
+  "categorie": [
+    { "id": "storia", "nome": "Missioni della storia", "gruppo": "attivita", "icona": "⭐", "colore": "#ffd60a" },
+    { "id": "furti-auto", "nome": "Furti d'auto", "gruppo": "attivita", "icona": "🚗", "colore": "#e5484d" },
+    { "id": "auto-lusso", "nome": "Auto di lusso", "gruppo": "attivita", "icona": "🏎️", "colore": "#ff7a1a" },
+    { "id": "rapine", "nome": "Rapine", "gruppo": "attivita", "icona": "🎭", "colore": "#a259ff" },
+    { "id": "gare", "nome": "Gare", "gruppo": "attivita", "icona": "🏁", "colore": "#3b82f6" },
+    { "id": "secondarie", "nome": "Attività secondarie", "gruppo": "attivita", "icona": "🎯", "colore": "#14b8a6" },
+    { "id": "soldi", "nome": "Soldi e oggetti di valore", "gruppo": "attivita", "icona": "💵", "colore": "#22c55e" },
+    { "id": "easter-egg", "nome": "Easter egg e segreti", "gruppo": "attivita", "icona": "🥚", "colore": "#ff5fa2" },
+    { "id": "collezionabili", "nome": "Collezionabili", "gruppo": "attivita", "icona": "💎", "colore": "#22d3ee" },
+    { "id": "altro-attivita", "nome": "Altro", "gruppo": "attivita", "icona": "📍", "colore": "#94a3b8" },
+
+    { "id": "bar", "nome": "Bar", "gruppo": "negozi", "icona": "☕", "colore": "#c08457" },
+    { "id": "barbieri", "nome": "Parrucchieri/Barbieri", "gruppo": "negozi", "icona": "💈", "colore": "#f472b6" },
+    { "id": "atm", "nome": "ATM", "gruppo": "negozi", "icona": "🏧", "colore": "#4ade80" },
+    { "id": "spray-go", "nome": "Spray&Go", "gruppo": "negozi", "icona": "🎨", "colore": "#fb923c" },
+    { "id": "birrerie", "nome": "Birrerie", "gruppo": "negozi", "icona": "🍺", "colore": "#eab308" },
+    { "id": "vestiti", "nome": "Negozi di vestiti", "gruppo": "negozi", "icona": "👕", "colore": "#818cf8" },
+    { "id": "altro-negozi", "nome": "Altro", "gruppo": "negozi", "icona": "🏪", "colore": "#78716c" }
+  ]
+}

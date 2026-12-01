@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>GTA VI Tracker</title>
+    <meta name="description" content="Mappa personale di missioni, attività e negozi di GTA VI" />
+    <meta name="theme-color" content="#0b0d12" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="GTA VI Tracker" />
+    <meta name="format-detection" content="telephone=no" />
+    <link rel="icon" href="icone/icona.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="icone/apple-touch-icon.png" />
+  </head>
+  <body>
+    <div id="app">
+      <header class="barra-alta">
+        <div class="riga-alta">
+          <label class="cerca">
+            <span aria-hidden="true">🔍</span>
+            <input id="cerca" type="search" placeholder="Cerca per nome…" autocomplete="off" enterkeyhint="search" />
+          </label>
+          <button id="btn-filtri" class="btn-icona" aria-label="Filtri">
+            <span aria-hidden="true">☰</span><span class="etichetta">Filtri</span><span id="badge-filtri" class="badge" hidden></span>
+          </button>
+        </div>
+        <div id="chips" class="chips" role="toolbar" aria-label="Categorie"></div>
+      </header>
+
+      <main>
+        <section id="vista-mappa" class="vista attiva">
+          <div id="mappa"></div>
+          <div id="banner-modifica" class="banner-modifica" hidden>
+            <span>✏️ <b>Modifica</b>: tieni premuto sulla mappa per aggiungere un punto, trascina i pin per spostarli.</span>
+            <button id="btn-fine-modifica" class="btn piccolo">Fine</button>
+          </div>
+          <div id="avviso-mappa" class="avviso-mappa" hidden></div>
+          <div class="fab">
+            <button id="btn-aggiungi" class="btn-tondo primario" aria-label="Aggiungi punto al centro" hidden>＋</button>
+            <button id="btn-ricentra" class="btn-tondo" aria-label="Ricentra la mappa" title="Ricentra la mappa">⌖</button>
+          </div>
+          <div id="mirino" class="mirino" hidden></div>
+        </section>
+        <section id="vista-lista" class="vista scorrevole" hidden></section>
+        <section id="vista-completate" class="vista scorrevole" hidden></section>
+        <section id="vista-altro" class="vista scorrevole" hidden></section>
+      </main>
+
+      <nav class="tab-bar">
+        <button data-vista="mappa" class="attivo"><span>🗺️</span>Mappa</button>
+        <button data-vista="lista"><span>📋</span>Lista</button>
+        <button data-vista="completate"><span>✅</span>Completate</button>
+        <button data-vista="altro"><span>⚙️</span>Altro</button>
+      </nav>
+    </div>
+
+    <div id="velo" class="velo" hidden></div>
+    <aside id="scheda" class="foglio" hidden aria-live="polite"></aside>
+    <aside id="pannello-filtri" class="foglio" hidden></aside>
+    <aside id="modulo" class="foglio alto" hidden></aside>
+    <div id="toast" class="toast" role="status"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
