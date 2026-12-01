@@ -1,1 +1,2594 @@
-[]
+[
+  {
+    "id": "storia-prologue",
+    "nome": "01. Prologue",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Prologo · missione 1 della storia · Lucia.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/missions/gta-6/prologue"
+    ],
+    "tag": [
+      "prologo",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-gone-fishing",
+    "nome": "02. Gone Fishing",
+    "categoria": "storia",
+    "x": 0.5338,
+    "y": 0.7333,
+    "descrizione": "Capitolo 1 · missione 2 della storia · Jason.\nPosizione APPROSSIMATIVA: zona di Pelican Valley. Correggila trascinando il pin quando la trovi.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/gone-fishing/"
+    ],
+    "tag": [
+      "capitolo-1",
+      "posizione-approssimativa"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-gear-up",
+    "nome": "03. Gear Up",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 1 · missione 3 della storia · Jason.\nPosizione NON ANCORA NOTA (indizio: Ammu-Nation): il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/gear-up/"
+    ],
+    "tag": [
+      "capitolo-1",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-unwanted-attention",
+    "nome": "04. Unwanted Attention",
+    "categoria": "storia",
+    "x": 0.5611,
+    "y": 0.6853,
+    "descrizione": "Capitolo 1 · missione 4 della storia · Jason.\nPosizione APPROSSIMATIVA: zona di Hamlet. Correggila trascinando il pin quando la trovi.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/unwanted-attention/"
+    ],
+    "tag": [
+      "capitolo-1",
+      "posizione-approssimativa"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-lab-fees",
+    "nome": "05. Lab Fees",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 1 · missione 5 della storia · Jason.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/lab-fees/"
+    ],
+    "tag": [
+      "capitolo-1",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-pipework",
+    "nome": "06. Pipework",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 1 · missione 6 della storia · Jason.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/pipework/"
+    ],
+    "tag": [
+      "capitolo-1",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-just-a-scratch",
+    "nome": "07. Just a Scratch",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 1 · missione 7 della storia · Jason.\nPosizione NON ANCORA NOTA (indizio: Coastal Auto Care): il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/just-a-scratch/"
+    ],
+    "tag": [
+      "capitolo-1",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-get-shirleys-rum",
+    "nome": "Get Shirley's Rum (facoltativa)",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 1 · missione facoltativa · Jason.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/get-shirleys-rum/"
+    ],
+    "tag": [
+      "capitolo-1",
+      "facoltativa",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-steal-the-scooter",
+    "nome": "Steal the Scooter (facoltativa)",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 1 · missione facoltativa · Jason.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/steal-the-scooter/"
+    ],
+    "tag": [
+      "capitolo-1",
+      "facoltativa",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-hey-arnold",
+    "nome": "08. Hey Arnold!",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 1 · missione 8 della storia · Jason.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/hey-arnold/"
+    ],
+    "tag": [
+      "capitolo-1",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-island-dreams",
+    "nome": "09. Island Dreams",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 1 · missione 9 della storia · Jason.\nPosizione NON ANCORA NOTA (indizio: immersione verso un relitto): il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/island-dreams/"
+    ],
+    "tag": [
+      "capitolo-1",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-feng-shui",
+    "nome": "10. Feng Shui",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 1 · missione 10 della storia · Jason.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/feng-shui/"
+    ],
+    "tag": [
+      "capitolo-1",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-pick-up-groceries",
+    "nome": "Pick Up Groceries (facoltativa)",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 1 · missione facoltativa · Jason.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/pick-up-groceries/"
+    ],
+    "tag": [
+      "capitolo-1",
+      "facoltativa",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-buy-flowers",
+    "nome": "Buy Flowers (facoltativa)",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 1 · missione facoltativa · Jason.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/buy-flowers/"
+    ],
+    "tag": [
+      "capitolo-1",
+      "facoltativa",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-buy-lucia-a-necklace",
+    "nome": "Buy Lucia a Necklace (facoltativa)",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 1 · missione facoltativa · Jason.\nPosizione NON ANCORA NOTA (indizio: The Siren's Chest): il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/buy-lucia-a-necklace/"
+    ],
+    "tag": [
+      "capitolo-1",
+      "facoltativa",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-get-the-chop",
+    "nome": "Get The Chop (facoltativa)",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 1 · missione facoltativa · Jason.\nPosizione NON ANCORA NOTA (indizio: Barnacle Beauties): il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/get-the-chop/"
+    ],
+    "tag": [
+      "capitolo-1",
+      "facoltativa",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-get-lucias-clothes",
+    "nome": "Get Lucia's Clothes (facoltativa)",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 1 · missione facoltativa · Jason.\nPosizione NON ANCORA NOTA (indizio: bar Manatee's Rest): il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/get-lucias-clothes/"
+    ],
+    "tag": [
+      "capitolo-1",
+      "facoltativa",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-catch-a-bigger-fish",
+    "nome": "Catch a Bigger Fish (facoltativa)",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 1 · missione facoltativa · Jason.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/catch-a-bigger-fish/"
+    ],
+    "tag": [
+      "capitolo-1",
+      "facoltativa",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-coming-home",
+    "nome": "11. Coming Home",
+    "categoria": "storia",
+    "x": 0.5611,
+    "y": 0.6853,
+    "descrizione": "Capitolo 1 · missione 11 della storia · Jason.\nPosizione APPROSSIMATIVA: zona di Hamlet (Hamlet Correctional). Correggila trascinando il pin quando la trovi.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/coming-home/"
+    ],
+    "tag": [
+      "capitolo-1",
+      "posizione-approssimativa"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-clean-up-after-donnie",
+    "nome": "12. Clean Up After Donnie",
+    "categoria": "storia",
+    "x": 0.5611,
+    "y": 0.6853,
+    "descrizione": "Capitolo 1 · missione 12 della storia · Jason.\nPosizione APPROSSIMATIVA: zona di Hamlet. Correggila trascinando il pin quando la trovi.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/clean-up-after-donnie/"
+    ],
+    "tag": [
+      "capitolo-1",
+      "posizione-approssimativa"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-buck-me",
+    "nome": "13. Buck Me",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 1 · missione 13 della storia · Jason.\nPosizione NON ANCORA NOTA (indizio: banca Fleeca): il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/buck-me/"
+    ],
+    "tag": [
+      "capitolo-1",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-down-to-earth",
+    "nome": "14. Down to Earth",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 1 · missione 14 della storia · Jason.\nPosizione NON ANCORA NOTA (indizio: porto turistico): il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/down-to-earth/"
+    ],
+    "tag": [
+      "capitolo-1",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-meditate-with-lucia",
+    "nome": "Meditate with Lucia (facoltativa)",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 1 · missione facoltativa · Jason.\nPosizione NON ANCORA NOTA (indizio: casa di Jason): il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/meditate-with-lucia/"
+    ],
+    "tag": [
+      "capitolo-1",
+      "facoltativa",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-find-the-lost-drugs",
+    "nome": "Find the Lost Drugs (facoltativa)",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 1 · missione facoltativa · Jason.\nPosizione NON ANCORA NOTA (indizio: palude): il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/find-the-lost-drugs/"
+    ],
+    "tag": [
+      "capitolo-1",
+      "facoltativa",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-deposit-cash-into-buckme",
+    "nome": "15. Deposit Cash Into BuckMe",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 1 · missione 15 della storia · Jason.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/deposit-cash-into-buckme/"
+    ],
+    "tag": [
+      "capitolo-1",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-save-for-the-future",
+    "nome": "16. Save for the Future",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 1 · missione 16 della storia · Jason.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/save-for-the-future/"
+    ],
+    "tag": [
+      "capitolo-1",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-day-release",
+    "nome": "17. Day Release",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 1 · missione 17 della storia · Lucia e Jason.\nPosizione NON ANCORA NOTA (indizio: Rusty Anchor): il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/day-release/"
+    ],
+    "tag": [
+      "capitolo-1",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-clock-out",
+    "nome": "Clock Out (facoltativa)",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 1 · missione facoltativa · Jason.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/clock-out/"
+    ],
+    "tag": [
+      "capitolo-1",
+      "facoltativa",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-clear-skies",
+    "nome": "18. Clear Skies",
+    "categoria": "storia",
+    "x": 0.3266,
+    "y": 0.8547,
+    "descrizione": "Capitolo 1 · missione 18 della storia · Jason.\nPosizione APPROSSIMATIVA: zona di Southwind. Correggila trascinando il pin quando la trovi.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/clear-skies/"
+    ],
+    "tag": [
+      "capitolo-1",
+      "posizione-approssimativa"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-building-a-life",
+    "nome": "19. Building a Life",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 1 · missione 19 della storia · Jason.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/building-a-life/"
+    ],
+    "tag": [
+      "capitolo-1",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-ring-the-bell",
+    "nome": "Ring the Bell! (facoltativa)",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 1 · missione facoltativa · Jason.\nPosizione NON ANCORA NOTA (indizio: Rusty Anchor): il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/ring-the-bell/"
+    ],
+    "tag": [
+      "capitolo-1",
+      "facoltativa",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-swamped",
+    "nome": "20. Swamped",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 1 · missione 20 della storia · Jason.\nPosizione NON ANCORA NOTA (indizio: porto turistico): il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/swamped/"
+    ],
+    "tag": [
+      "capitolo-1",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-don-gone",
+    "nome": "21. Don Gone",
+    "categoria": "storia",
+    "x": 0.5675,
+    "y": 0.8333,
+    "descrizione": "Capitolo 1 · missione 21 della storia · Jason.\nPosizione APPROSSIMATIVA: zona di Key Lento. Correggila trascinando il pin quando la trovi.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/don-gone/"
+    ],
+    "tag": [
+      "capitolo-1",
+      "posizione-approssimativa"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-donnies-lost-drugs",
+    "nome": "Donnie's Lost Drugs (facoltativa)",
+    "categoria": "storia",
+    "x": 0.6752,
+    "y": 0.7367,
+    "descrizione": "Capitolo 1 · missione facoltativa · Jason.\nPosizione APPROSSIMATIVA: zona di Corsair Key (al largo di Corsair Key). Correggila trascinando il pin quando la trovi.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/donnies-lost-drugs/"
+    ],
+    "tag": [
+      "capitolo-1",
+      "facoltativa",
+      "posizione-approssimativa"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-recalibration",
+    "nome": "22. Recalibration",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 1 · missione 22 della storia · Jason.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/recalibration/"
+    ],
+    "tag": [
+      "capitolo-1",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-tourist-trap",
+    "nome": "23. Tourist Trap",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 1 · missione 23 della storia · Lucia e Jason.\nPosizione NON ANCORA NOTA (indizio: punto di non ritorno del capitolo 1): il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/tourist-trap/"
+    ],
+    "tag": [
+      "capitolo-1",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-home-sweet-home",
+    "nome": "24. Home Sweet Home",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 1 · missione 24 della storia · Lucia.\nPosizione NON ANCORA NOTA (indizio: casa di Jason): il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/home-sweet-home/"
+    ],
+    "tag": [
+      "capitolo-1",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-discharge-time",
+    "nome": "25. Discharge Time",
+    "categoria": "storia",
+    "x": 0.6688,
+    "y": 0.52,
+    "descrizione": "Capitolo 1 · missione 25 della storia · Lucia.\nPosizione APPROSSIMATIVA: zona di Vice City (Vice City Hospital). Correggila trascinando il pin quando la trovi.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/discharge-time/"
+    ],
+    "tag": [
+      "capitolo-1",
+      "posizione-approssimativa"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-whats-in-the-bag",
+    "nome": "26. What's in the Bag?",
+    "categoria": "storia",
+    "x": 0.3057,
+    "y": 0.3567,
+    "descrizione": "Capitolo 2 · missione 26 della storia · Lucia.\nPosizione APPROSSIMATIVA: zona di Port Gellhorn (motel di Port Gellhorn). Correggila trascinando il pin quando la trovi.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/whats-in-the-bag/"
+    ],
+    "tag": [
+      "capitolo-2",
+      "posizione-approssimativa"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-ambulance-chaser",
+    "nome": "27. Ambulance Chaser",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 2 · missione 27 della storia · Lucia.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/ambulance-chaser/"
+    ],
+    "tag": [
+      "capitolo-2",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-take-care-of-jason",
+    "nome": "28. Play Nurse",
+    "categoria": "storia",
+    "x": 0.3057,
+    "y": 0.3567,
+    "descrizione": "Capitolo 2 · missione 28 della storia · Lucia.\nPosizione APPROSSIMATIVA: zona di Port Gellhorn (motel (probabilmente lo stesso di Port Gellhorn)). Correggila trascinando il pin quando la trovi.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/take-care-of-jason/"
+    ],
+    "tag": [
+      "capitolo-2",
+      "posizione-approssimativa"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-overnight-charges",
+    "nome": "29. Overnight Charges",
+    "categoria": "storia",
+    "x": 0.3057,
+    "y": 0.3567,
+    "descrizione": "Capitolo 2 · missione 29 della storia · Lucia.\nPosizione APPROSSIMATIVA: zona di Port Gellhorn (motel (probabilmente lo stesso di Port Gellhorn)). Correggila trascinando il pin quando la trovi.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/overnight-charges/"
+    ],
+    "tag": [
+      "capitolo-2",
+      "posizione-approssimativa"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-just-moved-in",
+    "nome": "30. Just Moved In",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 2 · missione 30 della storia · Lucia.\nPosizione NON ANCORA NOTA (indizio: vicino al motel, negozio Alpha): il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/just-moved-in/"
+    ],
+    "tag": [
+      "capitolo-2",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-girls-trip",
+    "nome": "31. Girls' Trip",
+    "categoria": "storia",
+    "x": 0.3057,
+    "y": 0.3567,
+    "descrizione": "Capitolo 2 · missione 31 della storia · Lucia.\nPosizione APPROSSIMATIVA: zona di Port Gellhorn (motel (probabilmente lo stesso di Port Gellhorn)). Correggila trascinando il pin quando la trovi.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/girls-trip/"
+    ],
+    "tag": [
+      "capitolo-2",
+      "posizione-approssimativa"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-pick-up-a-gun",
+    "nome": "Pick Up a Gun (facoltativa)",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 2 · missione facoltativa · Lucia.\nPosizione NON ANCORA NOTA (indizio: Gellhorn Outfitters): il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/pick-up-a-gun/"
+    ],
+    "tag": [
+      "capitolo-2",
+      "facoltativa",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-moses",
+    "nome": "32. Moses",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 2 · missione 32 della storia · Lucia.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/moses/"
+    ],
+    "tag": [
+      "capitolo-2",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-new-look",
+    "nome": "33. New Look",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 2 · missione 33 della storia · Lucia.\nPosizione NON ANCORA NOTA (indizio: Pearl House Hair Salon): il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/new-look/"
+    ],
+    "tag": [
+      "capitolo-2",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-how-do-i-look",
+    "nome": "34. How Do I Look?",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 2 · missione 34 della storia · Lucia.\nPosizione NON ANCORA NOTA (indizio: Bargain World): il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/how-do-i-look/"
+    ],
+    "tag": [
+      "capitolo-2",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-painkiller-supplier",
+    "nome": "35. Got Pills?",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 2 · missione 35 della storia · Lucia.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/painkiller-supplier/"
+    ],
+    "tag": [
+      "capitolo-2",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-daily-driver",
+    "nome": "36. Daily Driver",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 2 · missione 36 della storia · Lucia.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/daily-driver/"
+    ],
+    "tag": [
+      "capitolo-2",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-behind-on-payments",
+    "nome": "37. Behind on Payments",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 2 · missione 37 della storia · Lucia.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/behind-on-payments/"
+    ],
+    "tag": [
+      "capitolo-2",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-slam-dunk",
+    "nome": "38. Slam Dunk",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 2 · missione 38 della storia · Lucia.\nPosizione NON ANCORA NOTA (indizio: roulotte di Dunk): il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/slam-dunk/"
+    ],
+    "tag": [
+      "capitolo-2",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-breakfast-run",
+    "nome": "39. Breakfast Run",
+    "categoria": "storia",
+    "x": 0.3057,
+    "y": 0.3567,
+    "descrizione": "Capitolo 2 · missione 39 della storia · Lucia.\nPosizione APPROSSIMATIVA: zona di Port Gellhorn (motel (probabilmente lo stesso di Port Gellhorn)). Correggila trascinando il pin quando la trovi.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/breakfast-run/"
+    ],
+    "tag": [
+      "capitolo-2",
+      "posizione-approssimativa"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-coffee-break",
+    "nome": "40. Coffee Break",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 2 · missione 40 della storia · Lucia e Jason.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/coffee-break/"
+    ],
+    "tag": [
+      "capitolo-2",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-thrillbillies",
+    "nome": "Thrillbillies (facoltativa)",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 2 · missione facoltativa · Lucia e Jason.\nPosizione NON ANCORA NOTA (indizio: Thrillbilly Mud Club): il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/thrillbillies/"
+    ],
+    "tag": [
+      "capitolo-2",
+      "facoltativa",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-twist-wrist-smash-grab",
+    "nome": "Twist Wrist, Smash, Grab (facoltativa)",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 2 · missione facoltativa · Lucia e Jason.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/twist-wrist-smash-grab/"
+    ],
+    "tag": [
+      "capitolo-2",
+      "facoltativa",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-hit-avery-pawn",
+    "nome": "Hit Avery Pawn (facoltativa)",
+    "categoria": "storia",
+    "x": 0.3057,
+    "y": 0.3567,
+    "descrizione": "Capitolo 2 · missione facoltativa · Lucia e Jason.\nPosizione APPROSSIMATIVA: zona di Port Gellhorn. Correggila trascinando il pin quando la trovi.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/hit-avery-pawn/"
+    ],
+    "tag": [
+      "capitolo-2",
+      "facoltativa",
+      "posizione-approssimativa"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-hit-kingpin-bowling",
+    "nome": "Hit Kingpin Bowling (facoltativa)",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 2 · missione facoltativa · Lucia e Jason.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/hit-kingpin-bowling/"
+    ],
+    "tag": [
+      "capitolo-2",
+      "facoltativa",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-impounded-vehicle",
+    "nome": "Impounded Vehicle (facoltativa)",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 2 · missione facoltativa · Lucia e Jason.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/impounded-vehicle/"
+    ],
+    "tag": [
+      "capitolo-2",
+      "facoltativa",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-prepare-for-vice-city",
+    "nome": "41. Prepare for Vice City",
+    "categoria": "storia",
+    "x": 0.6688,
+    "y": 0.52,
+    "descrizione": "Capitolo 2 · missione 41 della storia · Lucia e Jason.\nPosizione APPROSSIMATIVA: zona di Vice City. Correggila trascinando il pin quando la trovi.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/prepare-for-vice-city/"
+    ],
+    "tag": [
+      "capitolo-2",
+      "posizione-approssimativa"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-afternoon-delight",
+    "nome": "42. Afternoon Delight",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 2 · missione 42 della storia · Lucia e Jason.\nPosizione NON ANCORA NOTA (indizio: Delights): il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/afternoon-delight/"
+    ],
+    "tag": [
+      "capitolo-2",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-checking-out",
+    "nome": "43. Checking Out",
+    "categoria": "storia",
+    "x": 0.3057,
+    "y": 0.3567,
+    "descrizione": "Capitolo 2 · missione 43 della storia · Lucia e Jason.\nPosizione APPROSSIMATIVA: zona di Port Gellhorn (motel, partenza per Vice City · punto di non ritorno del capitolo 2). Correggila trascinando il pin quando la trovi.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/checking-out/"
+    ],
+    "tag": [
+      "capitolo-2",
+      "posizione-approssimativa"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-welcome-to-vice-city",
+    "nome": "44. Welcome to Vice City",
+    "categoria": "storia",
+    "x": 0.6688,
+    "y": 0.52,
+    "descrizione": "Capitolo 3 · missione 44 della storia · Lucia e Jason.\nPosizione APPROSSIMATIVA: zona di Vice City. Correggila trascinando il pin quando la trovi.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/welcome-to-vice-city/"
+    ],
+    "tag": [
+      "capitolo-3",
+      "posizione-approssimativa"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-dealers-choice",
+    "nome": "45. Dealer's Choice",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 3 · missione 45 della storia · Jason.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/dealers-choice/"
+    ],
+    "tag": [
+      "capitolo-3",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-meet-the-heders",
+    "nome": "46. Meet the Heders",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 3 · missione 46 della storia · Lucia e Jason.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/meet-the-heders/"
+    ],
+    "tag": [
+      "capitolo-3",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-dubious-provenance",
+    "nome": "47. Dubious Provenance",
+    "categoria": "storia",
+    "x": 0.2874,
+    "y": 0.528,
+    "descrizione": "Capitolo 3 · missione 47 della storia · Lucia e Jason.\nPosizione APPROSSIMATIVA: zona di Capri (negozio di antiquariato). Correggila trascinando il pin quando la trovi.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/dubious-provenance/"
+    ],
+    "tag": [
+      "capitolo-3",
+      "posizione-approssimativa"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-mami-knows-best",
+    "nome": "48. Mami Knows Best",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 3 · missione 48 della storia · Lucia.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/mami-knows-best/"
+    ],
+    "tag": [
+      "capitolo-3",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-get-your-wheels",
+    "nome": "Get Your Wheels (facoltativa)",
+    "categoria": "storia",
+    "x": 0.6688,
+    "y": 0.52,
+    "descrizione": "Capitolo 3 · missione facoltativa.\nPosizione APPROSSIMATIVA: zona di Vice City. Correggila trascinando il pin quando la trovi.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/get-your-wheels/"
+    ],
+    "tag": [
+      "capitolo-3",
+      "facoltativa",
+      "posizione-approssimativa"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-tyrone",
+    "nome": "49. Tyrone",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 3 · missione 49 della storia · Jason.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/tyrone/"
+    ],
+    "tag": [
+      "capitolo-3",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-here-kitty-kitty",
+    "nome": "50. Here, Kitty Kitty",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 3 · missione 50 della storia · Jason.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/here-kitty-kitty/"
+    ],
+    "tag": [
+      "capitolo-3",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-send-money-to-lorena",
+    "nome": "51. Send Money to Lorena",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 3 · missione 51 della storia.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/send-money-to-lorena/"
+    ],
+    "tag": [
+      "capitolo-3",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-car-service",
+    "nome": "52. Car Service",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 3 · missione 52 della storia · Lucia.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/car-service/"
+    ],
+    "tag": [
+      "capitolo-3",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-send-more-money-to-lorena",
+    "nome": "53. Send More Money to Lorena",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 3 · missione 53 della storia.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/send-more-money-to-lorena/"
+    ],
+    "tag": [
+      "capitolo-3",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-top-billing",
+    "nome": "54. Top Billing",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 3 · missione 54 della storia · Lucia e Jason.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/top-billing/"
+    ],
+    "tag": [
+      "capitolo-3",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-boobie-time",
+    "nome": "55. Boobie Time",
+    "categoria": "storia",
+    "x": 0.6688,
+    "y": 0.52,
+    "descrizione": "Capitolo 3 · missione 55 della storia · Jason.\nPosizione APPROSSIMATIVA: zona di Vice City. Correggila trascinando il pin quando la trovi.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/boobie-time/"
+    ],
+    "tag": [
+      "capitolo-3",
+      "posizione-approssimativa"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-yasmanis-jewelry-jobs",
+    "nome": "56. Yasmani's Jewelry Jobs",
+    "categoria": "storia",
+    "x": 0.6688,
+    "y": 0.52,
+    "descrizione": "Capitolo 3 · missione 56 della storia · Lucia e Jason.\nPosizione APPROSSIMATIVA: zona di Vice City. Correggila trascinando il pin quando la trovi.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/yasmanis-jewelry-jobs/"
+    ],
+    "tag": [
+      "capitolo-3",
+      "posizione-approssimativa"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-first-impressions",
+    "nome": "57. First Impressions",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 3 · missione 57 della storia · Lucia e Jason.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/first-impressions/"
+    ],
+    "tag": [
+      "capitolo-3",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-caught-slipping",
+    "nome": "58. Caught Slipping",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 3 · missione 58 della storia · Lucia e Jason.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/caught-slipping/"
+    ],
+    "tag": [
+      "capitolo-3",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-crosstown-traffic",
+    "nome": "59. Crosstown Traffic",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 3 · missione 59 della storia · Lucia e Jason.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/crosstown-traffic/"
+    ],
+    "tag": [
+      "capitolo-3",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-credit-check",
+    "nome": "60. Credit Check",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 3 · missione 60 della storia · Lucia e Jason.\nPosizione NON ANCORA NOTA (indizio: base di Raul): il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/credit-check/"
+    ],
+    "tag": [
+      "capitolo-3",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-steal-the-zorrusso-for-randy",
+    "nome": "61. Clonin' Keys, Makin' Gs",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 3 · missione 61 della storia · Lucia e Jason.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/steal-the-zorrusso-for-randy/"
+    ],
+    "tag": [
+      "capitolo-3",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-race-against-yago",
+    "nome": "Race Against Yago (facoltativa)",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 3 · missione facoltativa · Jason.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/race-against-yago/"
+    ],
+    "tag": [
+      "capitolo-3",
+      "facoltativa",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-sinfrontera-national-bank",
+    "nome": "62. Sinfrontera National Bank",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 3 · missione 62 della storia · Lucia e Jason.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/sinfrontera-national-bank/"
+    ],
+    "tag": [
+      "capitolo-3",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-security-expert",
+    "nome": "63. Security Expert",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 3 · missione 63 della storia · Lucia e Jason.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/security-expert/"
+    ],
+    "tag": [
+      "capitolo-3",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-heist-planning",
+    "nome": "64. Heist Planning",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 3 · missione 64 della storia.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/heist-planning/"
+    ],
+    "tag": [
+      "capitolo-3",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-ride-or-die",
+    "nome": "65. Ride or Die",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 3 · missione 65 della storia · Jason.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/ride-or-die/"
+    ],
+    "tag": [
+      "capitolo-3",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-company-property",
+    "nome": "66. Company Property",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 3 · missione 66 della storia · Lucia e Jason.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/company-property/"
+    ],
+    "tag": [
+      "capitolo-3",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-the-missing-link",
+    "nome": "67. The Missing Link",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 3 · missione 67 della storia · Lucia e Jason.\nPosizione NON ANCORA NOTA (indizio: combattimento di galli): il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/the-missing-link/"
+    ],
+    "tag": [
+      "capitolo-3",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-safe-word",
+    "nome": "68. Safe Word",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 3 · missione 68 della storia · Lucia e Jason.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/safe-word/"
+    ],
+    "tag": [
+      "capitolo-3",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-cooties",
+    "nome": "69. Cooties",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 3 · missione 69 della storia · Lucia.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/cooties/"
+    ],
+    "tag": [
+      "capitolo-3",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-south-leonida-real-estate",
+    "nome": "70. South Leonida Real Estate",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 3 · missione 70 della storia · Lucia.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/south-leonida-real-estate/"
+    ],
+    "tag": [
+      "capitolo-3",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-this-is-a-free-call-from",
+    "nome": "Pick Up Shayna (facoltativa)",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 3 · missione facoltativa · Lucia.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/this-is-a-free-call-from/"
+    ],
+    "tag": [
+      "capitolo-3",
+      "facoltativa",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-hidden-charges",
+    "nome": "71. Hidden Charges",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 3 · missione 71 della storia · Lucia e Jason.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/hidden-charges/"
+    ],
+    "tag": [
+      "capitolo-3",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-bricked-up",
+    "nome": "72. Bricked Up",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 3 · missione 72 della storia · Lucia e Jason.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/bricked-up/"
+    ],
+    "tag": [
+      "capitolo-3",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-the-cartel-heist",
+    "nome": "73. The Cartel Heist",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 3 · missione 73 della storia · Lucia e Jason.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/the-cartel-heist/"
+    ],
+    "tag": [
+      "capitolo-3",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-ocean-beach",
+    "nome": "74. Ocean Beach",
+    "categoria": "storia",
+    "x": 0.8604,
+    "y": 0.5233,
+    "descrizione": "Capitolo 4 – Vice City, Baby · missione 74 della storia · Lucia e Jason.\nPosizione APPROSSIMATIVA: zona di Ocean Beach. Correggila trascinando il pin quando la trovi.",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/ocean-beach/"
+    ],
+    "tag": [
+      "capitolo-4",
+      "posizione-approssimativa"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-another-life",
+    "nome": "75. Another Life",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 4 – Vice City, Baby · missione 75 della storia · Lucia.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.\nDati da verificare (lista letta solo in parte).",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/another-life/"
+    ],
+    "tag": [
+      "capitolo-4",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-pool-day",
+    "nome": "Pool Day (facoltativa)",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 4 – Vice City, Baby · missione facoltativa · Lucia e Jason.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.\nDati da verificare (lista letta solo in parte).",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/pool-day/"
+    ],
+    "tag": [
+      "capitolo-4",
+      "facoltativa",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-attend-eddie-acostas-party",
+    "nome": "Attend Eddie Acosta's Party (facoltativa)",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 4 – Vice City, Baby · missione facoltativa · Lucia e Jason.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.\nDati da verificare (lista letta solo in parte).",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/attend-eddie-acostas-party/"
+    ],
+    "tag": [
+      "capitolo-4",
+      "facoltativa",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-company-cars",
+    "nome": "77. Company Cars",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 4 – Vice City, Baby · missione 77 della storia · Lucia e Jason.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.\nDati da verificare (lista letta solo in parte).",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/company-cars/"
+    ],
+    "tag": [
+      "capitolo-4",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-lawyer-up",
+    "nome": "78. Lawyer Up",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 4 – Vice City, Baby · missione 78 della storia · Lucia e Jason.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.\nDati da verificare (lista letta solo in parte).",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/lawyer-up/"
+    ],
+    "tag": [
+      "capitolo-4",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-party-hard",
+    "nome": "79. Party Hard",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 4 – Vice City, Baby · missione 79 della storia · Lucia e Jason.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.\nDati da verificare (lista letta solo in parte).",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/party-hard/"
+    ],
+    "tag": [
+      "capitolo-4",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-heavy-lifting",
+    "nome": "80. Heavy Lifting",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 4 – Vice City, Baby · missione 80 della storia · Lucia e Jason.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.\nDati da verificare (lista letta solo in parte).",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/heavy-lifting/"
+    ],
+    "tag": [
+      "capitolo-4",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-its-a-date",
+    "nome": "It's a Date! (facoltativa)",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 4 – Vice City, Baby · missione facoltativa · Lucia e Jason.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.\nDati da verificare (lista letta solo in parte).",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/its-a-date/"
+    ],
+    "tag": [
+      "capitolo-4",
+      "facoltativa",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-photo-shoot",
+    "nome": "81. Photo/Shoot",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 4 – Vice City, Baby · missione 81 della storia.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.\nDati da verificare (lista letta solo in parte).",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/photo-shoot/"
+    ],
+    "tag": [
+      "capitolo-4",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-bad-driver",
+    "nome": "Bad Driver! (facoltativa)",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 4 – Vice City, Baby · missione facoltativa.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.\nDati da verificare (lista letta solo in parte).",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/bad-driver/"
+    ],
+    "tag": [
+      "capitolo-4",
+      "facoltativa",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-making-gainz",
+    "nome": "82. Making Gainz",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 4 – Vice City, Baby · missione 82 della storia · Lucia.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.\nDati da verificare (lista letta solo in parte).",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/making-gainz/"
+    ],
+    "tag": [
+      "capitolo-4",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-too-much-baggage",
+    "nome": "83. Too Much Baggage",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 4 – Vice City, Baby · missione 83 della storia · Jason.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.\nDati da verificare (lista letta solo in parte).",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/too-much-baggage/"
+    ],
+    "tag": [
+      "capitolo-4",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-watch-it",
+    "nome": "84. Watch It",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 4 – Vice City, Baby · missione 84 della storia · Jason.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.\nDati da verificare (lista letta solo in parte).",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/watch-it/"
+    ],
+    "tag": [
+      "capitolo-4",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-cash-injections",
+    "nome": "85. Cash Injections",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 4 – Vice City, Baby · missione 85 della storia · Lucia.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.\nDati da verificare (lista letta solo in parte).",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/cash-injections/"
+    ],
+    "tag": [
+      "capitolo-4",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-amateur-hour",
+    "nome": "86. Amateur Hour",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 4 – Vice City, Baby · missione 86 della storia · Lucia.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.\nDati da verificare (lista letta solo in parte).",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/amateur-hour/"
+    ],
+    "tag": [
+      "capitolo-4",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-dirty-work",
+    "nome": "87. Dirty Work",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 4 – Vice City, Baby · missione 87 della storia · Lucia e Jason.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.\nDati da verificare (lista letta solo in parte).",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/dirty-work/"
+    ],
+    "tag": [
+      "capitolo-4",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-adventures-in-babysitting",
+    "nome": "88. Adventures in Babysitting",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 4 – Vice City, Baby · missione 88 della storia · Jason.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.\nDati da verificare (lista letta solo in parte).",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/adventures-in-babysitting/"
+    ],
+    "tag": [
+      "capitolo-4",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-fresh-evidence",
+    "nome": "89. Fresh Evidence",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 4 – Vice City, Baby · missione 89 della storia · Jason.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.\nDati da verificare (lista letta solo in parte).",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/fresh-evidence/"
+    ],
+    "tag": [
+      "capitolo-4",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-power-play",
+    "nome": "90. Power Play",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 4 – Vice City, Baby · missione 90 della storia · Lucia e Jason.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.\nDati da verificare (lista letta solo in parte).",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/power-play/"
+    ],
+    "tag": [
+      "capitolo-4",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-childs-play",
+    "nome": "91. Child's Play",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 4 – Vice City, Baby · missione 91 della storia · Lucia e Jason.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.\nDati da verificare (lista letta solo in parte).",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/childs-play/"
+    ],
+    "tag": [
+      "capitolo-4",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-headliners",
+    "nome": "92. Headliners",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 4 – Vice City, Baby · missione 92 della storia · Lucia e Jason.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.\nDati da verificare (lista letta solo in parte).",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/headliners/"
+    ],
+    "tag": [
+      "capitolo-4",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-close-surveillance",
+    "nome": "93. Close Surveillance",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 4 – Vice City, Baby · missione 93 della storia · Jason.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.\nDati da verificare (lista letta solo in parte).",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/close-surveillance/"
+    ],
+    "tag": [
+      "capitolo-4",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-delivery-method",
+    "nome": "94. Delivery Method",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 4 – Vice City, Baby · missione 94 della storia · Jason.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.\nDati da verificare (lista letta solo in parte).",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/delivery-method/"
+    ],
+    "tag": [
+      "capitolo-4",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-team-building",
+    "nome": "95. Team Building",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 4 – Vice City, Baby · missione 95 della storia · Lucia.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.\nDati da verificare (lista letta solo in parte).",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/team-building/"
+    ],
+    "tag": [
+      "capitolo-4",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-fully-catered",
+    "nome": "96. Fully Catered",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 4 – Vice City, Baby · missione 96 della storia · Lucia e Jason.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.\nDati da verificare (lista letta solo in parte).",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/fully-catered/"
+    ],
+    "tag": [
+      "capitolo-4",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-vcia-takedown",
+    "nome": "97. VCIA Takedown",
+    "categoria": "storia",
+    "x": 0.5657,
+    "y": 0.57,
+    "descrizione": "Capitolo 4 – Vice City, Baby · missione 97 della storia · Lucia e Jason.\nPosizione APPROSSIMATIVA: zona di VCIA (aeroporto VCIA (dedotto dal titolo)). Correggila trascinando il pin quando la trovi.\nDati da verificare (lista letta solo in parte).",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/vcia-takedown/"
+    ],
+    "tag": [
+      "capitolo-4",
+      "posizione-approssimativa"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-tie-up-loose-ends",
+    "nome": "98. Tie Up Loose Ends",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 4 – Vice City, Baby · missione 98 della storia · Lucia e Jason.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.\nDati da verificare (lista letta solo in parte).",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/tie-up-loose-ends/"
+    ],
+    "tag": [
+      "capitolo-4",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-thats-where-the-money-is",
+    "nome": "That's Where the Money Is… (facoltativa)",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 4 – Vice City, Baby · missione facoltativa · Lucia e Jason.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.\nDati da verificare (lista letta solo in parte).",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/thats-where-the-money-is/"
+    ],
+    "tag": [
+      "capitolo-4",
+      "facoltativa",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-sunset",
+    "nome": "99. Sunset",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 4 – Vice City, Baby · missione 99 della storia · Lucia e Jason.\nPosizione NON ANCORA NOTA (indizio: punto di non ritorno): il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.\nDati da verificare (lista letta solo in parte).",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/sunset/"
+    ],
+    "tag": [
+      "capitolo-4",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-starting-from-zero",
+    "nome": "100. Starting From Zero",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 4 – Vice City, Baby · missione 100 della storia · Lucia e Jason.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.\nDati da verificare (lista letta solo in parte).",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/starting-from-zero/"
+    ],
+    "tag": [
+      "capitolo-4",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-bird-in-the-hand",
+    "nome": "101. Bird in the Hand",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 5 – Top of the World, Ma · missione 101 della storia · Lucia e Jason.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.\nDati da verificare (lista letta solo in parte).",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/bird-in-the-hand/"
+    ],
+    "tag": [
+      "capitolo-5",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-taking-liberties",
+    "nome": "102. Taking Liberties",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 5 – Top of the World, Ma · missione 102 della storia · Lucia e Jason.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.\nDati da verificare (lista letta solo in parte).",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/taking-liberties/"
+    ],
+    "tag": [
+      "capitolo-5",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-doggie-bag",
+    "nome": "103. Doggie Bag",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 5 – Top of the World, Ma · missione 103 della storia · Lucia e Jason.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.\nDati da verificare (lista letta solo in parte).",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/doggie-bag/"
+    ],
+    "tag": [
+      "capitolo-5",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-vc-baby",
+    "nome": "104. VC Baby",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 5 – Top of the World, Ma · missione 104 della storia · Lucia e Jason.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.\nDati da verificare (lista letta solo in parte).",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/vc-baby/"
+    ],
+    "tag": [
+      "capitolo-5",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-operation-savage-glory",
+    "nome": "105. Operation Savage Glory",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 5 – Top of the World, Ma · missione 105 della storia · Lucia e Jason.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.\nDati da verificare (lista letta solo in parte).",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/operation-savage-glory/"
+    ],
+    "tag": [
+      "capitolo-5",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-honest-abe",
+    "nome": "106. Honest Abe",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 5 – Top of the World, Ma · missione 106 della storia · Lucia e Jason.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.\nDati da verificare (lista letta solo in parte).",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/honest-abe/"
+    ],
+    "tag": [
+      "capitolo-5",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-unfinished-business",
+    "nome": "107. Unfinished Business",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 5 – Top of the World, Ma · missione 107 della storia · Lucia e Jason.\nPosizione NON ANCORA NOTA (indizio: punto di non ritorno): il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.\nDati da verificare (lista letta solo in parte).",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/unfinished-business/"
+    ],
+    "tag": [
+      "capitolo-5",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-protective-custody",
+    "nome": "108. Protective Custody",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 5 – Top of the World, Ma · missione 108 della storia · Lucia e Jason.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.\nDati da verificare (lista letta solo in parte).",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/protective-custody/"
+    ],
+    "tag": [
+      "capitolo-5",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  },
+  {
+    "id": "storia-the-end-of-the-road",
+    "nome": "109. The End of the Road",
+    "categoria": "storia",
+    "x": 0.1551,
+    "y": 0.1233,
+    "descrizione": "Capitolo 5 – Top of the World, Ma · missione 109 della storia · Lucia e Jason.\nPosizione NON ANCORA NOTA: il pin è parcheggiato nel riquadro in alto a sinistra. In modalità modifica trascinalo dove inizia la missione.\nDati da verificare (lista letta solo in parte).",
+    "requisiti": "",
+    "ricompensa": "",
+    "fonti": [
+      "https://www.gtabase.com/gta-6/missions/the-end-of-the-road/"
+    ],
+    "tag": [
+      "capitolo-5",
+      "da-posizionare"
+    ],
+    "screenshot": "",
+    "aggiunto_il": "2026-12-01"
+  }
+]
